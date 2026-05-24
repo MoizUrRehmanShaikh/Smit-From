@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <center><img src="./SAYLANI WELFARE LOGO.jpg" alt="logo" width="250"></center>
+
+    <h2><center>Saylani Online Academy</center></h2> 
+    <form action="./submit.html" method="get">
+        
+        <table cellpadding="3" cellspacing="3" bgcolor="gray" align="center">
+             
+            <tr><td colspan="2" align="center">
+                    <h3>Student Registration Form</h3>
+                </td>
+            </tr>
+            <tr> <td><label for="Name">Name:</label></td>
+            <td><input type="text" placeholder="Name" required></td></tr>
+                
+            <tr>
+                <td><label for="Father Name">Father Name:</label></td>
+                <td><input type="text" placeholder="Father Name" required></td>
+            </tr>
+                    <tr> <td><label for="Possward">Possward:</label></td>
+                        <td><input type=" password" placeholder="********" minlength="8" maxlength="10" required></td>
+                    </tr>
+
+                    <tr> <td><label for="Address">Address:</label></td>
+                        <td><textarea name="address" id="address" required>Address</textarea></td>
+                     </tr> 
+                    <tr> <td><label for="gender">Gender:</label></td> 
+                        <td><input type="radio" name="gender" id="male" value="male" required>
+                    <label for="male">Male</label>
+                <input type="radio" name="gender" id="female" value="female">
+            <label for="female">Female</label></td></tr>
+            
+                <tr> <td><label for="language">Language:</label></td>
+                    <td><input type="checkbox" name="language" id="Urd" value="urdu">
+                    <label for="Urd">Urdu</label>
+                        <input type="checkbox" name="language" id="Eng" value="English">
+                        <label for="Eng">English</label>
+                        <input type="checkbox" name="language" id="Arb" value="Arabic">
+                         <label for="Arb">Arabic</label>
+                    <input type="checkbox" name="language" id="Chin" value="Chines">
+                    <label for="Chin">Chines</label></td></tr>
+
+                    <tr> <td><label for="dob">DOB:</label></td>
+                    <td><input type="date" name="date" required></td></tr>
+                    <tr> <td><label for="Email">Email:</label></td>
+                    <td><input type="email" name="" placeholder="Email ID" title="example@gmail.com" required></td></tr>
+                    <tr> <td><label for="Mobile Number">Mobile Number:</label></td>
+                    <td><input type="number" placeholder="Mobile Number" required></td></tr>
+                    <tr> <td><label for="city">City:</label></td>
+                    <td><select name="" id="" required>
+                        <option value="" disabled selected>Select Your City</option>
+                        <option value="Karachi">Karachi</option>
+                        <option value="Hyderabad">Hyderabad</option>
+                        <option value="Islamabad">Islamabad</option>
+                        <option value="Quetta">Quetta</option>
+                    </select></td></tr>
+                    <tr>
+            <td><label for="hobbies">Hobbies:</label></td>
+            <td>
+                <select id="hobbies" name="hobbies" size="4" multiple>
+                    <option value="cricket">Cricket</option>
+                    <option value="football">Football</option>
+                    <option value="hokey">Hokey</option>
+                    <option value="tennis">Tennis</option>
+                </select>
+            </td>
+        </tr>
+
+        <tr>
+            <td><label for="picture">Picture Upload:</label></td>
+            <td>
+                <input type="file" id="picture" name="picture">
+                <button type="button">Upload</button>
+            </td>
+        </tr>
+
+        <tr><td></td>
+                        <td><input type="submit" value="Submit Form"  ></td>
+                    </tr> 
+
+        </table>
+    </form>
+        
+</body>
+</html>
